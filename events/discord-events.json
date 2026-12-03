@@ -1,8 +1,8 @@
 {
   "schema": "resonantdao/discord-events@1",
-  "generated_at": "2026-12-02T12:54:04Z",
+  "generated_at": "2026-12-03T15:39:26Z",
   "guild_id": "1423225702135894111",
-  "count": 10,
+  "count": 9,
   "events": [
     {
       "id": "1521061356646961234",
@@ -16,32 +16,6 @@
       "location": "Discord voice",
       "interested": 31,
       "url": "https://discord.com/events/1423225702135894111/1521061356646961234"
-    },
-    {
-      "id": "1519366696559972352",
-      "name": "AI Stack",
-      "description": "Hardware to harness, helping each member design the right personal AI stack. Join us to learn and get personal advice.",
-      "image": "https://cdn.discordapp.com/guild-events/1519366696559972352/5eca4680995a9b0dcf8bb75873965bdb.png?size=512",
-      "start": "2026-12-02T18:00:00+00:00",
-      "end": "2026-12-02T19:00:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "voice",
-      "location": "Discord voice",
-      "interested": 92,
-      "url": "https://discord.com/events/1423225702135894111/1519366696559972352"
-    },
-    {
-      "id": "1519308543310823494",
-      "name": "Creative Lab — ResonantDAO",
-      "description": "Making things alone is hard. Creative Lab is where the creatives and artists of ResonantDAO come together to do the work, not talk about it, but actually make. Bring your ideas, your half-finished projects, your stuck pieces. Share what you're exploring, get real feedback, support others, and build things together. No agendas, no deliverables, just creative time among people who get it. This isn't about tech or AI. It's about craft, expression, and the human side of making. We learn together, p…",
-      "image": "https://cdn.discordapp.com/guild-events/1519308543310823494/5fcbbdc4ec26892cfc85b3b5e1d36788.png?size=512",
-      "start": "2026-12-02T18:30:00+00:00",
-      "end": "2026-12-02T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "voice",
-      "location": "Discord voice",
-      "interested": 36,
-      "url": "https://discord.com/events/1423225702135894111/1519308543310823494"
     },
     {
       "id": "1519310167894786128",
@@ -64,8 +38,8 @@
       "start": "2026-12-04T18:00:00+00:00",
       "end": "2026-12-04T20:00:00+00:00",
       "status": "SCHEDULED",
-      "kind": "external",
-      "location": "https://us06web.zoom.us/j/4636020243?pwd=TEU5RHFUWVhiUmxadkVrNHlIbmhWdz09",
+      "kind": "voice",
+      "location": "Discord voice",
       "interested": 31,
       "url": "https://discord.com/events/1423225702135894111/1519304427939561582"
     },
@@ -77,36 +51,10 @@
       "start": "2026-12-04T19:30:00+00:00",
       "end": "2026-12-04T21:30:00+00:00",
       "status": "SCHEDULED",
-      "kind": "external",
-      "location": "https://us06web.zoom.us/j/4636020243?pwd=TEU5RHFUWVhiUmxadkVrNHlIbmhWdz09",
+      "kind": "voice",
+      "location": "Discord voice",
       "interested": 18,
       "url": "https://discord.com/events/1423225702135894111/1519944153973391481"
-    },
-    {
-      "id": "1524014529049133137",
-      "name": "ResonantOS Coding Academy",
-      "description": "AI workflows, development practices, and live Q&A.",
-      "image": "https://cdn.discordapp.com/guild-events/1524014529049133137/69582da0e8801594185cb96cc49cc202.png?size=512",
-      "start": "2026-12-06T19:00:00+00:00",
-      "end": "2026-12-06T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "external",
-      "location": "https://us06web.zoom.us/j/4636020243?pwd=TEU5RHFUWVhiUmxadkVrNHlIbmhWdz09",
-      "interested": 39,
-      "url": "https://discord.com/events/1423225702135894111/1524014529049133137"
-    },
-    {
-      "id": "1523301264623140874",
-      "name": "The Resonant Co-Op Engine",
-      "description": "Got a project that needs hands, or skills looking for a collaborative spark? This is where they meet. The Co-Op Engine is our weekly 45-minute sync for turning ideas into working team experiments. Come to share a concept, offer your skills, or just listen in and see how we collaborate. Everyone is welcome, no experience required. How the 45 minutes run: 00:00 - 00:05 | Grounding: A quick welcome. 00:05 - 00:30 | The Match Floor: Rapid 90-second outlines. Share a project, a skill, or a collabora…",
-      "image": "https://cdn.discordapp.com/guild-events/1523301264623140874/47f062e82d9be4310a39b51e4a52cf90.png?size=512",
-      "start": "2026-12-06T20:00:00+00:00",
-      "end": "2026-12-06T22:00:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "external",
-      "location": "https://us06web.zoom.us/j/4636020243?pwd=TEU5RHFUWVhiUmxadkVrNHlIbmhWdz09",
-      "interested": 39,
-      "url": "https://discord.com/events/1423225702135894111/1523301264623140874"
     },
     {
       "id": "1552675419923156992",
@@ -133,6 +81,45 @@
       "location": "Discord voice",
       "interested": 67,
       "url": "https://discord.com/events/1423225702135894111/1519306427737313330"
+    },
+    {
+      "id": "1519366696559972352",
+      "name": "AI Stack",
+      "description": "Hardware to harness, helping each member design the right personal AI stack. Join us to learn and get personal advice.",
+      "image": "https://cdn.discordapp.com/guild-events/1519366696559972352/5eca4680995a9b0dcf8bb75873965bdb.png?size=512",
+      "start": "2026-12-09T18:00:00+00:00",
+      "end": "2026-12-09T19:00:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 97,
+      "url": "https://discord.com/events/1423225702135894111/1519366696559972352"
+    },
+    {
+      "id": "1519308543310823494",
+      "name": "Creative Lab — ResonantDAO",
+      "description": "Making things alone is hard. Creative Lab is where the creatives and artists of ResonantDAO come together to do the work, not talk about it, but actually make. Bring your ideas, your half-finished projects, your stuck pieces. Share what you're exploring, get real feedback, support others, and build things together. No agendas, no deliverables, just creative time among people who get it. This isn't about tech or AI. It's about craft, expression, and the human side of making. We learn together, p…",
+      "image": "https://cdn.discordapp.com/guild-events/1519308543310823494/5fcbbdc4ec26892cfc85b3b5e1d36788.png?size=512",
+      "start": "2026-12-10T18:00:00+00:00",
+      "end": "2026-12-10T19:30:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 38,
+      "url": "https://discord.com/events/1423225702135894111/1519308543310823494"
+    },
+    {
+      "id": "1523301264623140874",
+      "name": "The Resonant Co-Op Engine",
+      "description": "Got a project that needs hands, or skills looking for a collaborative spark? This is where they meet. The Co-Op Engine is our weekly 45-minute sync for turning ideas into working team experiments. Come to share a concept, offer your skills, or just listen in and see how we collaborate. Everyone is welcome, no experience required. How the 45 minutes run: 00:00 - 00:05 | Grounding: A quick welcome. 00:05 - 00:30 | The Match Floor: Rapid 90-second outlines. Share a project, a skill, or a collabora…",
+      "image": "https://cdn.discordapp.com/guild-events/1523301264623140874/47f062e82d9be4310a39b51e4a52cf90.png?size=512",
+      "start": "2027-01-17T20:00:00+00:00",
+      "end": "2027-01-17T22:00:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 39,
+      "url": "https://discord.com/events/1423225702135894111/1523301264623140874"
     }
   ]
 }
