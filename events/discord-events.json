@@ -1,8 +1,8 @@
 {
   "schema": "resonantdao/discord-events@1",
-  "generated_at": "2026-12-03T15:39:26Z",
+  "generated_at": "2026-12-04T08:52:15Z",
   "guild_id": "1423225702135894111",
-  "count": 9,
+  "count": 8,
   "events": [
     {
       "id": "1521061356646961234",
@@ -16,19 +16,6 @@
       "location": "Discord voice",
       "interested": 31,
       "url": "https://discord.com/events/1423225702135894111/1521061356646961234"
-    },
-    {
-      "id": "1519310167894786128",
-      "name": "Augmented Minds",
-      "description": "On non-tech days, we focus on our humanity and our community.",
-      "image": "https://cdn.discordapp.com/guild-events/1519310167894786128/cdf92ef8b29296fec737041964a99990.png?size=512",
-      "start": "2026-12-03T18:00:00+00:00",
-      "end": "2026-12-03T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "voice",
-      "location": "Discord voice",
-      "interested": 18,
-      "url": "https://discord.com/events/1423225702135894111/1519310167894786128"
     },
     {
       "id": "1519304427939561582",
