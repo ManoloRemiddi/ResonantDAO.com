@@ -1,8 +1,8 @@
 {
   "schema": "resonantdao/discord-events@1",
-  "generated_at": "2026-12-16T23:31:03Z",
+  "generated_at": "2026-12-17T11:28:02Z",
   "guild_id": "1423225702135894111",
-  "count": 7,
+  "count": 8,
   "events": [
     {
       "id": "1519308543310823494",
@@ -68,6 +68,19 @@
       "location": "Discord voice",
       "interested": 66,
       "url": "https://discord.com/events/1423225702135894111/1519306427737313330"
+    },
+    {
+      "id": "1519366696559972352",
+      "name": "AI Stack",
+      "description": "Hardware to harness, helping each member design the right personal AI stack. Join us to learn and get personal advice.",
+      "image": "https://cdn.discordapp.com/guild-events/1519366696559972352/5eca4680995a9b0dcf8bb75873965bdb.png?size=512",
+      "start": "2026-12-23T18:00:00+00:00",
+      "end": "2026-12-23T19:00:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 102,
+      "url": "https://discord.com/events/1423225702135894111/1519366696559972352"
     },
     {
       "id": "1521061356646961234",
