@@ -1,22 +1,9 @@
 {
   "schema": "resonantdao/discord-events@1",
-  "generated_at": "2026-12-17T21:25:50Z",
+  "generated_at": "2026-12-18T18:16:21Z",
   "guild_id": "1423225702135894111",
   "count": 8,
   "events": [
-    {
-      "id": "1519304427939561582",
-      "name": "Friday Automation - Showcase your project",
-      "description": "Talk to @Mel DeWeese or @ximonomix to reserve a spot.",
-      "image": "https://cdn.discordapp.com/guild-events/1519304427939561582/bd0de23f55d3ea47166e1088f60127b4.png?size=512",
-      "start": "2026-12-18T18:00:00+00:00",
-      "end": "2026-12-18T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "voice",
-      "location": "Discord voice",
-      "interested": 31,
-      "url": "https://discord.com/events/1423225702135894111/1519304427939561582"
-    },
     {
       "id": "1519944153973391481",
       "name": "Community Leader Session",
@@ -66,7 +53,7 @@
       "status": "SCHEDULED",
       "kind": "voice",
       "location": "Discord voice",
-      "interested": 103,
+      "interested": 104,
       "url": "https://discord.com/events/1423225702135894111/1519366696559972352"
     },
     {
@@ -81,6 +68,19 @@
       "location": "Discord voice",
       "interested": 38,
       "url": "https://discord.com/events/1423225702135894111/1519308543310823494"
+    },
+    {
+      "id": "1519304427939561582",
+      "name": "Friday Automation - Showcase your project",
+      "description": "Talk to @Mel DeWeese or @ximonomix to reserve a spot.",
+      "image": "https://cdn.discordapp.com/guild-events/1519304427939561582/bd0de23f55d3ea47166e1088f60127b4.png?size=512",
+      "start": "2026-12-25T18:00:00+00:00",
+      "end": "2026-12-25T20:00:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 33,
+      "url": "https://discord.com/events/1423225702135894111/1519304427939561582"
     },
     {
       "id": "1521061356646961234",
