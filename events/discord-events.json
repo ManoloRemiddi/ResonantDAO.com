@@ -1,8 +1,8 @@
 {
   "schema": "resonantdao/discord-events@1",
-  "generated_at": "2026-12-22T21:38:53Z",
+  "generated_at": "2026-12-23T08:39:14Z",
   "guild_id": "1423225702135894111",
-  "count": 6,
+  "count": 7,
   "events": [
     {
       "id": "1519366696559972352",
@@ -14,7 +14,7 @@
       "status": "SCHEDULED",
       "kind": "voice",
       "location": "Discord voice",
-      "interested": 105,
+      "interested": 107,
       "url": "https://discord.com/events/1423225702135894111/1519366696559972352"
     },
     {
@@ -68,6 +68,19 @@
       "location": "Discord voice",
       "interested": 32,
       "url": "https://discord.com/events/1423225702135894111/1521061356646961234"
+    },
+    {
+      "id": "1519306427737313330",
+      "name": "Resonant Academy",
+      "description": "We learn from one another. We learn through doing.",
+      "image": "https://cdn.discordapp.com/guild-events/1519306427737313330/a323bd3611accde0936c8081731f3540.png?size=512",
+      "start": "2026-12-29T18:00:00+00:00",
+      "end": "2026-12-29T20:00:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 66,
+      "url": "https://discord.com/events/1423225702135894111/1519306427737313330"
     },
     {
       "id": "1523301264623140874",
