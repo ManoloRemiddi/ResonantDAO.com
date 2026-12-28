@@ -1,22 +1,9 @@
 {
   "schema": "resonantdao/discord-events@1",
-  "generated_at": "2026-12-26T08:13:56Z",
+  "generated_at": "2026-12-28T19:48:29Z",
   "guild_id": "1423225702135894111",
   "count": 7,
   "events": [
-    {
-      "id": "1521061356646961234",
-      "name": "ResonantDAO Exploration & Community Sync",
-      "description": "In this 90-minute call, we explore our DAO, from token economics and social dynamics to growth and governance. We share updates on what we’re building, including ResonantOS, and discuss upcoming community calls and initiatives. Duration: 1 hour and 30 minutes.",
-      "image": "https://cdn.discordapp.com/guild-events/1521061356646961234/9b2ce174f19aa57f78615f24c81761bc.png?size=512",
-      "start": "2026-12-28T18:30:00+00:00",
-      "end": "2027-01-04T19:30:00+00:00",
-      "status": "SCHEDULED",
-      "kind": "voice",
-      "location": "Discord voice",
-      "interested": 32,
-      "url": "https://discord.com/events/1423225702135894111/1521061356646961234"
-    },
     {
       "id": "1519306427737313330",
       "name": "Resonant Academy",
@@ -40,7 +27,7 @@
       "status": "SCHEDULED",
       "kind": "voice",
       "location": "Discord voice",
-      "interested": 108,
+      "interested": 109,
       "url": "https://discord.com/events/1423225702135894111/1519366696559972352"
     },
     {
@@ -81,6 +68,19 @@
       "location": "Discord voice",
       "interested": 19,
       "url": "https://discord.com/events/1423225702135894111/1519944153973391481"
+    },
+    {
+      "id": "1521061356646961234",
+      "name": "ResonantDAO Exploration & Community Sync",
+      "description": "In this 90-minute call, we explore our DAO, from token economics and social dynamics to growth and governance. We share updates on what we’re building, including ResonantOS, and discuss upcoming community calls and initiatives. Duration: 1 hour and 30 minutes.",
+      "image": "https://cdn.discordapp.com/guild-events/1521061356646961234/9b2ce174f19aa57f78615f24c81761bc.png?size=512",
+      "start": "2027-01-11T18:30:00+00:00",
+      "end": "2027-01-18T19:30:00+00:00",
+      "status": "SCHEDULED",
+      "kind": "voice",
+      "location": "Discord voice",
+      "interested": 33,
+      "url": "https://discord.com/events/1423225702135894111/1521061356646961234"
     },
     {
       "id": "1523301264623140874",
